@@ -1,0 +1,39 @@
+<section class="page active">
+  <h2 class="page-title">계좌관리</h2>
+  <div class="card mb">
+    <div class="card-header">새 계좌 개설</div>
+    <div class="form-row">
+      <select id="account-type">
+        <option value="입출금">입출금통장</option>
+        <option value="적금">저축통장</option>
+      </select>
+      <button class="btn-primary" onclick="createAccount()">개설</button>
+    </div>
+  </div>
+  <div id="account-list"></div>
+
+  <div class="modal hidden" id="deposit-modal">
+    <div class="modal-box">
+      <h3>입금</h3>
+      <input type="hidden" id="dep-account">
+      <div class="field"><label>금액</label>
+        <input type="number" id="dep-amount" placeholder="금액 입력" min="1"></div>
+      <div class="modal-btns">
+        <button class="btn-primary" onclick="doDeposit()">입금</button>
+        <button class="btn-ghost" onclick="closeModal('deposit-modal')">취소</button>
+      </div>
+    </div>
+  </div>
+  <div class="modal hidden" id="withdraw-modal">
+    <div class="modal-box">
+      <h3>출금</h3>
+      <input type="hidden" id="wd-account">
+      <div class="field"><label>금액</label>
+        <input type="number" id="wd-amount" placeholder="금액 입력" min="1"></div>
+      <div class="modal-btns">
+        <button class="btn-primary" onclick="doWithdraw()">출금</button>
+        <button class="btn-ghost" onclick="closeModal('withdraw-modal')">취소</button>
+      </div>
+    </div>
+  </div>
+</section>

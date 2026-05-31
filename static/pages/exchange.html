@@ -1,0 +1,36 @@
+<section class="page active">
+  <h2 class="page-title">환전</h2>
+  <div class="row-two">
+    <div class="card">
+      <div class="card-header">실시간 환율</div>
+      <div id="exchange-rates"></div>
+    </div>
+    <div class="card">
+      <div class="card-header">환율 계산기</div>
+      <div class="field"><label>통화 (출발)</label>
+        <select id="ex-from">
+          <option value="KRW">KRW (원)</option>
+          <option value="USD">USD (달러)</option>
+          <option value="JPY">JPY (엔)</option>
+          <option value="EUR">EUR (유로)</option>
+          <option value="CNY">CNY (위안)</option>
+        </select></div>
+      <div class="field"><label>통화 (도착)</label>
+        <select id="ex-to">
+          <option value="USD">USD (달러)</option>
+          <option value="KRW">KRW (원)</option>
+          <option value="JPY">JPY (엔)</option>
+          <option value="EUR">EUR (유로)</option>
+          <option value="CNY">CNY (위안)</option>
+        </select></div>
+      <div class="field"><label>금액</label>
+        <input type="number" id="ex-amount" placeholder="금액 입력" min="1"></div>
+      <button class="btn-ghost full" onclick="calcExchange()">계산하기</button>
+      <div id="ex-result" class="ex-result"></div>
+      <div class="field mt"><label>출금 계좌</label>
+        <select id="ex-account"></select></div>
+      <button class="btn-primary full" onclick="executeExchange()">환전 실행</button>
+      <p id="ex-msg" class="msg"></p>
+    </div>
+  </div>
+</section>

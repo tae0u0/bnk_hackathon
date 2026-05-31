@@ -1,0 +1,27 @@
+<section class="page active">
+  <h2 class="page-title">프로필</h2>
+  <div class="row-two">
+    <div class="card">
+      <div class="card-header">내 정보</div>
+      <div class="profile-avatar-wrap">
+        <img id="profile-img" class="profile-img" src="" alt="">
+        <div id="profile-avatar-text" class="profile-avatar-big">U</div>
+      </div>
+      <div id="profile-info"></div>
+    </div>
+    <div class="card">
+      <div class="card-header">프로필 이미지 변경</div>
+      <input type="file" id="profile-file" accept="image/*">
+      <button class="btn-primary full mt" onclick="uploadProfile()">업로드</button>
+      <p id="profile-msg" class="msg"></p>
+      <hr class="divider">
+      <div class="card-header">비밀번호 변경</div>
+      <div class="field"><label>현재 비밀번호</label>
+        <input type="password" id="pw-old" placeholder="현재 비밀번호"></div>
+      <div class="field"><label>새 비밀번호</label>
+        <input type="password" id="pw-new" placeholder="새 비밀번호"></div>
+      <button class="btn-primary full" onclick="changePassword()">변경</button>
+      <p id="pw-msg" class="msg"></p>
+    </div>
+  </div>
+</section>

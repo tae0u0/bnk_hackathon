@@ -1,0 +1,38 @@
+<section class="page active">
+  <h2 class="page-title">적금</h2>
+  <div class="tab-bar mb">
+    <button class="tab active" onclick="showSavingTab('products', this)">상품목록</button>
+    <button class="tab" onclick="showSavingTab('my', this)">내 적금</button>
+  </div>
+  <div id="savings-products" class="saving-tab active"></div>
+  <div id="savings-my" class="saving-tab hidden"></div>
+
+  <div class="modal hidden" id="savings-join-modal">
+    <div class="modal-box">
+      <h3>적금 가입</h3>
+      <input type="hidden" id="sj-product-id">
+      <div class="field"><label>연결 계좌</label>
+        <select id="sj-account"></select></div>
+      <div class="field"><label>월 납입액</label>
+        <input type="number" id="sj-monthly" placeholder="월 납입액" min="1000"></div>
+      <div class="modal-btns">
+        <button class="btn-primary" onclick="doJoinSavings()">가입</button>
+        <button class="btn-ghost" onclick="closeModal('savings-join-modal')">취소</button>
+      </div>
+    </div>
+  </div>
+  <div class="modal hidden" id="savings-deposit-modal">
+    <div class="modal-box">
+      <h3>적금 납입</h3>
+      <input type="hidden" id="sd-savings-id">
+      <div class="field"><label>출금 계좌</label>
+        <select id="sd-account"></select></div>
+      <div class="field"><label>금액</label>
+        <input type="number" id="sd-amount" placeholder="금액 입력" min="1"></div>
+      <div class="modal-btns">
+        <button class="btn-primary" onclick="doSavingsDeposit()">납입</button>
+        <button class="btn-ghost" onclick="closeModal('savings-deposit-modal')">취소</button>
+      </div>
+    </div>
+  </div>
+</section>

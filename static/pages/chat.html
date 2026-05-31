@@ -1,0 +1,17 @@
+<section class="page active">
+  <h2 class="page-title">실시간 채팅</h2>
+  <div class="chat-layout">
+    <div class="chat-rooms">
+      <div class="room-item active" data-room="general" onclick="joinRoom('general', this)">일반</div>
+      <div class="room-item" data-room="invest" onclick="joinRoom('invest', this)">투자</div>
+      <div class="room-item" data-room="notice" onclick="joinRoom('notice', this)">공지</div>
+    </div>
+    <div class="chat-body">
+      <div id="chat-messages" class="chat-messages"></div>
+      <div class="chat-input-row">
+        <input type="text" id="chat-input" placeholder="메시지를 입력하세요..." onkeydown="if(event.key==='Enter')sendChat()">
+        <button class="btn-primary" onclick="sendChat()">전송</button>
+      </div>
+    </div>
+  </div>
+</section>

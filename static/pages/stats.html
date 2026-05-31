@@ -1,0 +1,31 @@
+<section class="page active">
+  <h2 class="page-title">통계</h2>
+  <div class="tab-bar mb">
+    <button class="tab active" onclick="showStatTab('monthly', this)">월별 통계</button>
+    <button class="tab" onclick="showStatTab('daily', this)">일별 통계</button>
+    <button class="tab" onclick="showStatTab('summary', this)">요약</button>
+  </div>
+  <div id="stat-monthly" class="stat-tab active">
+    <div class="filter-row">
+      <input type="number" id="stat-year" value="" placeholder="연도">
+      <button class="btn-primary" onclick="loadMonthly()">조회</button>
+    </div>
+    <div id="monthly-chart"></div>
+  </div>
+  <div id="stat-daily" class="stat-tab hidden">
+    <div class="filter-row">
+      <input type="number" id="stat-d-year" placeholder="연도">
+      <input type="number" id="stat-d-month" placeholder="월" min="1" max="12">
+      <button class="btn-primary" onclick="loadDaily()">조회</button>
+    </div>
+    <div id="daily-chart"></div>
+  </div>
+  <div id="stat-summary" class="stat-tab hidden">
+    <div class="filter-row">
+      <input type="number" id="stat-s-year" placeholder="연도">
+      <input type="number" id="stat-s-month" placeholder="월" min="1" max="12">
+      <button class="btn-primary" onclick="loadSummary()">조회</button>
+    </div>
+    <div id="summary-data"></div>
+  </div>
+</section>

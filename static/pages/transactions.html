@@ -1,0 +1,20 @@
+<section class="page active">
+  <h2 class="page-title">거래내역</h2>
+  <div class="card mb">
+    <div class="filter-row">
+      <select id="tx-account"></select>
+      <select id="tx-type">
+        <option value="">전체</option>
+        <option value="DEPOSIT">입금</option>
+        <option value="WITHDRAWAL">출금</option>
+        <option value="TRANSFER_IN">이체입금</option>
+        <option value="TRANSFER_OUT">이체출금</option>
+        <option value="EXCHANGE">환전</option>
+      </select>
+      <input type="date" id="tx-from">
+      <input type="date" id="tx-to">
+      <button class="btn-primary" onclick="loadTransactions()">조회</button>
+    </div>
+  </div>
+  <div id="tx-list"></div>
+</section>

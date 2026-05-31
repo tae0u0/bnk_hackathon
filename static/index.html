@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BNK 디지털뱅킹</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<!-- 인증 화면 -->
+<div id="auth-screen" class="auth-screen">
+  <div class="auth-card">
+    <div class="auth-logo">
+      <div class="logo-mark">B</div>
+      <span>BNK Bank</span>
+    </div>
+    <div class="tab-bar">
+      <button class="tab active" data-tab="login">로그인</button>
+      <button class="tab" data-tab="register">회원가입</button>
+    </div>
+
+    <form id="login-form" class="auth-form">
+      <div class="field">
+        <label>아이디</label>
+        <input type="text" id="login-username" placeholder="아이디를 입력하세요" required>
+      </div>
+      <div class="field">
+        <label>비밀번호</label>
+        <input type="password" id="login-password" placeholder="비밀번호를 입력하세요" required>
+      </div>
+      <button type="submit" class="btn-primary full">로그인</button>
+      <p id="login-error" class="error-msg"></p>
+    </form>
+
+    <form id="register-form" class="auth-form hidden">
+      <div class="field">
+        <label>아이디</label>
+        <input type="text" id="reg-username" placeholder="아이디를 입력하세요" required>
+      </div>
+      <div class="field">
+        <label>비밀번호</label>
+        <input type="password" id="reg-password" placeholder="비밀번호를 입력하세요" required>
+      </div>
+      <div class="field">
+        <label>이름</label>
+        <input type="text" id="reg-name" placeholder="이름을 입력하세요" required>
+      </div>
+      <div class="field">
+        <label>이메일</label>
+        <input type="email" id="reg-email" placeholder="이메일을 입력하세요">
+      </div>
+      <button type="submit" class="btn-primary full">회원가입</button>
+      <p id="reg-error" class="error-msg"></p>
+    </form>
+  </div>
+</div>
+
+<!-- 메인 앱 -->
+<div id="app" class="app hidden">
+
+  <!-- 사이드바 -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-mark">B</div>
+      <span>BNK Bank</span>
+    </div>
+    <div class="user-info">
+      <div class="avatar" id="nav-avatar">U</div>
+      <div>
+        <div class="user-name" id="nav-username">사용자</div>
+        <div class="user-role">일반 고객</div>
+      </div>
+      <span class="alert-badge hidden" id="alert-badge">0</span>
+    </div>
+    <nav class="nav">
+      <a href="#/dashboard" class="nav-item active" data-page="dashboard">
+        <span class="nav-icon">◎</span> 대시보드
+      </a>
+      <a href="#/accounts" class="nav-item" data-page="accounts">
+        <span class="nav-icon">⊞</span> 계좌관리
+      </a>
+      <a href="#/transfer" class="nav-item" data-page="transfer">
+        <span class="nav-icon">↔</span> 이체
+      </a>
+      <a href="#/transactions" class="nav-item" data-page="transactions">
+        <span class="nav-icon">≡</span> 거래내역
+      </a>
+      <a href="#/stats" class="nav-item" data-page="stats">
+        <span class="nav-icon">▦</span> 통계
+      </a>
+      <a href="#/savings" class="nav-item" data-page="savings">
+        <span class="nav-icon">♦</span> 적금
+      </a>
+      <a href="#/loans" class="nav-item" data-page="loans">
+        <span class="nav-icon">₩</span> 대출
+      </a>
+      <a href="#/exchange" class="nav-item" data-page="exchange">
+        <span class="nav-icon">⟳</span> 환전
+      </a>
+      <a href="#/qr" class="nav-item" data-page="qr">
+        <span class="nav-icon">▣</span> QR 송금
+      </a>
+      <a href="#/chat" class="nav-item" data-page="chat">
+        <span class="nav-icon">✉</span> 채팅
+      </a>
+      <a href="#/alerts" class="nav-item" data-page="alerts">
+        <span class="nav-icon">🔔</span> 알림
+      </a>
+      <a href="#/profile" class="nav-item" data-page="profile">
+        <span class="nav-icon">☺</span> 프로필
+      </a>
+    </nav>
+    <button id="logout-btn" class="btn-logout">로그아웃</button>
+  </aside>
+
+  <!-- 콘텐츠 영역 -->
+  <main class="main-content"></main>
+</div>
+
+<!-- 토스트 -->
+<div id="toast" class="toast hidden"></div>
+
+<script src="/static/js/core.js"></script>
+<script src="/static/js/accounts.js"></script>
+<script src="/static/js/dashboard.js"></script>
+<script src="/static/js/stats.js"></script>
+<script src="/static/js/savings.js"></script>
+<script src="/static/js/loans.js"></script>
+<script src="/static/js/exchange.js"></script>
+<script src="/static/js/qr.js"></script>
+<script src="/static/js/chat.js"></script>
+<script src="/static/js/alerts.js"></script>
+<script src="/static/js/profile.js"></script>
+<script src="/static/js/app.js"></script>
+</body>
+</html>
